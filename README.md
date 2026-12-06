@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="assets/hero.svg?v=3" width="100%" alt="Seeya Vhora — Computer Science Student" />
+  <img src="assets/hero.svg?v=4" width="100%" alt="Seeya Vhora — Computer Science Student" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=600&size=18&pause=1000&color=B39DFF&center=true&vCenter=true&width=800&lines=Where+code+meets+physics;Turning+ideas+into+intelligent+systems;Engineering+the+future+through+logic;Solving+problems+with+code,+maths,+and+creativity;Building+systems+inspired+by+science" alt="Where code meets physics" />
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=600&size=18&pause=1000&color=FF8FCF&center=true&vCenter=true&width=800&lines=Where+code+meets+physics;Turning+ideas+into+intelligent+systems;Engineering+the+future+through+logic;Solving+problems+with+code,+maths,+and+creativity;Building+systems+inspired+by+science" alt="Where code meets physics" />
 </div>
 
 <br>
 
-<img src="assets/t_about.svg?v=3" width="100%" alt="About Me" />
+<img src="assets/t_about.svg?v=4" width="100%" alt="About Me" />
 
 Welcome to my digital universe! I am a **Computer Science student** with a relentless builder mindset and a deep curiosity for understanding how the universe works — both physically and computationally.
 
@@ -17,17 +17,17 @@ Welcome to my digital universe! I am a **Computer Science student** with a relen
 
 <br>
 
-<img src="assets/t_stack.svg?v=3" width="100%" alt="Skills & Technologies" />
-<img src="assets/stack.svg?v=3" width="100%" alt="Python, C++, JavaScript, TypeScript, Rust, Go, Java, React, Next.js, HTML5, CSS3, Node.js, MongoDB, PostgreSQL, TensorFlow, PyTorch, Scikit-Learn, Docker, Git, Linux" />
+<img src="assets/t_stack.svg?v=4" width="100%" alt="Skills & Technologies" />
+<img src="assets/stack.svg?v=4" width="100%" alt="Python, C++, JavaScript, TypeScript, Rust, Go, Java, React, Next.js, HTML5, CSS3, Node.js, MongoDB, PostgreSQL, TensorFlow, PyTorch, Scikit-Learn, Docker, Git, Linux" />
 
 <br>
 
-<img src="assets/t_focus.svg?v=3" width="100%" alt="Current Focus" />
-<img src="assets/focus.svg?v=3" width="100%" alt="AI & ML · Robotics · Problem Solving & Algorithms" />
+<img src="assets/t_focus.svg?v=4" width="100%" alt="Current Focus" />
+<img src="assets/focus.svg?v=4" width="100%" alt="AI & ML · Robotics · Problem Solving & Algorithms" />
 
 <br>
 
-<img src="assets/t_projects.svg?v=3" width="100%" alt="Featured Projects" />
+<img src="assets/t_projects.svg?v=4" width="100%" alt="Featured Projects" />
 
 <p align="center"><em>Systems initializing... new projects deploying soon.</em></p>
 
@@ -37,17 +37,17 @@ Welcome to my digital universe! I am a **Computer Science student** with a relen
 
 <br>
 
-<img src="assets/t_stats.svg?v=3" width="100%" alt="GitHub Analytics" />
+<img src="assets/t_stats.svg?v=4" width="100%" alt="GitHub Analytics" />
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=SeeyaVhora&background=0D0B14&border=2A2340&stroke=2A2340&ring=B39DFF&fire=FF8FCF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF8FCF&sideLabels=B39DFF&dates=8E87A3&border_radius=14" width="62%" alt="GitHub Streak" />
   <br><br>
-  <img src="assets/contrib.svg?v=3" width="100%" alt="Contribution Graph" />
+  <img src="assets/contrib.svg?v=4" width="100%" alt="Contribution Graph" />
 </div>
 
 <br>
 
-<img src="assets/t_contact.svg?v=3" width="100%" alt="Let's Connect" />
+<img src="assets/t_contact.svg?v=4" width="100%" alt="Let's Connect" />
 
 <div align="center">
   <br>
