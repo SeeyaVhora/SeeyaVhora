@@ -1,12 +1,12 @@
 """Render assets/contrib.svg: a themed contribution heatmap + 30-day activity graph."""
-import base64, json, os, sys, urllib.request
+import json, os, sys, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pixelfont import convert
 from datetime import date
 
 USER = os.environ.get("GH_USER", "SeeyaVhora")
 OUT = sys.argv[1] if len(sys.argv) > 1 else "assets/contrib.svg"
 FONT = "Consolas, 'JetBrains Mono', 'Courier New', monospace"
-TTF = os.path.join(os.path.dirname(OUT) or ".", "Silkscreen.ttf")
-F64 = base64.b64encode(open(TTF, "rb").read()).decode()
 PINK, LAV, BLUE, BG, LINE = "#FF8FCF", "#B39DFF", "#7FB8FF", "#0D0B14", "#2A2340"
 
 
@@ -77,7 +77,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="1
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{PINK}"/><stop offset=".5" stop-color="{LAV}"/><stop offset="1" stop-color="{BLUE}"/></linearGradient>
 <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{LAV}" stop-opacity=".45"/><stop offset="1" stop-color="{LAV}" stop-opacity="0"/></linearGradient>
-<style>@font-face{{font-family:px;src:url(data:font/ttf;base64,{F64}) format('truetype')}}.px{{font-family:px,{FONT}}}.ln{{stroke-dasharray:3000;stroke-dashoffset:3000;animation:d 2.5s ease-out forwards}}@keyframes d{{to{{stroke-dashoffset:0}}}}</style>
+<style>.ln{{stroke-dasharray:3000;stroke-dashoffset:3000;animation:d 2.5s ease-out forwards}}@keyframes d{{to{{stroke-dashoffset:0}}}}</style>
 </defs>
 <path d="{notch(8, 8, 890, 456)}" fill="#3A2775"/><path d="{notch(2, 2, 890, 456)}" fill="{BG}" stroke="{LINE}" stroke-width="2"/>
 <text class="px" x="30" y="36" fill="#fff" font-size="16">CONTRIBUTION GRAPH</text>
@@ -91,5 +91,5 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" width="1
 {dots}{xl}
 </svg>'''
 os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
-open(OUT, "w", encoding="utf-8").write(svg)
+open(OUT, "w", encoding="utf-8").write(convert(svg))
 print(f"wrote {OUT}: {len(days)} days, {total} contributions")
