@@ -54,7 +54,6 @@ Welcome to my digital universe! I am a **Computer Science student** with a relen
   <a href="https://github.com/SeeyaVhora"><img src="https://img.shields.io/badge/GitHub-FF8FCF?style=for-the-badge&logo=github&logoColor=0D0B14" alt="GitHub" /></a>
   <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-B39DFF?style=for-the-badge&logo=linkedin&logoColor=0D0B14" alt="LinkedIn" /></a>
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-7FB8FF?style=for-the-badge&logo=gmail&logoColor=0D0B14" alt="Email" /></a>
-  <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-CDBDFF?style=for-the-badge&logo=safari&logoColor=0D0B14" alt="Portfolio" /></a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8FCF,50:B39DFF,100:7FB8FF&height=110&section=footer" width="100%" />
