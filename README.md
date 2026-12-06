@@ -42,7 +42,7 @@ Welcome to my digital universe! I am a **Computer Science student** with a relen
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=SeeyaVhora&background=0D0B14&border=2A2340&stroke=2A2340&ring=B39DFF&fire=FF8FCF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF8FCF&sideLabels=B39DFF&dates=8E87A3&border_radius=14" width="100%" alt="GitHub Streak" />
   <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SeeyaVhora&bg_color=0D0B14&color=B39DFF&title_color=FF8FCF&line=FF8FCF&point=7FB8FF&area=true&area_color=B39DFF&hide_border=true&radius=14&custom_title=Contribution%20Graph" width="100%" alt="Contribution Graph" />
+  <img src="assets/contrib.svg" width="100%" alt="Contribution Graph" />
 </div>
 
 <br>
