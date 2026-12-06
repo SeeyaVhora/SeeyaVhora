@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 468" width="100%" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif">
+<style>.p{transform-box:fill-box;transform-origin:center;animation:p 2.4s ease-in-out infinite}@keyframes p{50%{transform:scale(1.25);opacity:.05}}</style>
+<rect width="900" height="468" rx="16" fill="#0D0B14"/>
+<line x1="52" y1="66" x2="52" y2="402" stroke="#B39DFF" stroke-width="2" stroke-dasharray="4 6" opacity=".6"/>
+<rect x="120" y="20" width="760" height="92" rx="12" fill="#14111D" stroke="#2A2340"/>
+<text x="146" y="52" fill="#fff" font-size="17" font-weight="700">AI &amp; Machine Learning</text>
+<text x="146" y="74" fill="#FF8FCF" font-size="13">neural architectures · intelligent systems</text>
+<text x="146" y="96" fill="#C9C3DA" font-size="13.5">Designing neural architectures and intelligent systems.</text>
+<circle class="p" style="animation-delay:0.0s" cx="52" cy="66" r="28" fill="#FF8FCF" opacity=".25"/>
+<circle cx="52" cy="66" r="24" fill="#FF8FCF"/>
+<text x="52" y="71" text-anchor="middle" fill="#0D0B14" font-size="14" font-weight="800">01</text><rect x="120" y="132" width="760" height="92" rx="12" fill="#14111D" stroke="#2A2340"/>
+<text x="146" y="164" fill="#fff" font-size="17" font-weight="700">Exploring Robotics</text>
+<text x="146" y="186" fill="#B39DFF" font-size="13">physics simulation · autonomy</text>
+<text x="146" y="208" fill="#C9C3DA" font-size="13.5">Simulating physics and programming autonomous logic.</text>
+<circle class="p" style="animation-delay:0.6s" cx="52" cy="178" r="28" fill="#B39DFF" opacity=".25"/>
+<circle cx="52" cy="178" r="24" fill="#B39DFF"/>
+<text x="52" y="183" text-anchor="middle" fill="#0D0B14" font-size="14" font-weight="800">02</text><rect x="120" y="244" width="760" height="92" rx="12" fill="#14111D" stroke="#2A2340"/>
+<text x="146" y="276" fill="#fff" font-size="17" font-weight="700">Problem Solving &amp; Algorithms</text>
+<text x="146" y="298" fill="#7FB8FF" font-size="13">mathematics · optimization</text>
+<text x="146" y="320" fill="#C9C3DA" font-size="13.5">Optimizing computational and mathematical models.</text>
+<circle class="p" style="animation-delay:1.2s" cx="52" cy="290" r="28" fill="#7FB8FF" opacity=".25"/>
+<circle cx="52" cy="290" r="24" fill="#7FB8FF"/>
+<text x="52" y="295" text-anchor="middle" fill="#0D0B14" font-size="14" font-weight="800">03</text><rect x="120" y="356" width="760" height="92" rx="12" fill="#14111D" stroke="#2A2340"/>
+<text x="146" y="388" fill="#fff" font-size="17" font-weight="700">Full Stack Development</text>
+<text x="146" y="410" fill="#B39DFF" font-size="13">modern web · scalability</text>
+<text x="146" y="432" fill="#C9C3DA" font-size="13.5">Architecting scalable and performant modern web apps.</text>
+<circle class="p" style="animation-delay:1.7999999999999998s" cx="52" cy="402" r="28" fill="#B39DFF" opacity=".25"/>
+<circle cx="52" cy="402" r="24" fill="#B39DFF"/>
+<text x="52" y="407" text-anchor="middle" fill="#0D0B14" font-size="14" font-weight="800">04</text></svg>
