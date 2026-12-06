@@ -17,13 +17,13 @@ Welcome to my digital universe! I am a **Computer Science student** with a relen
 
 <br>
 
-<img src="assets/t_focus.svg" width="100%" alt="Current Focus" />
-<img src="assets/focus.svg" width="100%" alt="AI & ML · Robotics · Problem Solving & Algorithms · Full Stack Development" />
+<img src="assets/t_stack.svg" width="100%" alt="Skills & Technologies" />
+<img src="assets/stack.svg" width="100%" alt="Python, C++, JavaScript, TypeScript, Rust, Go, Java, React, Next.js, HTML5, CSS3, Node.js, MongoDB, PostgreSQL, TensorFlow, PyTorch, Scikit-Learn, Docker, Git, Linux" />
 
 <br>
 
-<img src="assets/t_stack.svg" width="100%" alt="Skills & Technologies" />
-<img src="assets/stack.svg" width="100%" alt="Python, C++, JavaScript, TypeScript, Rust, Go, Java, React, Next.js, HTML5, CSS3, Node.js, MongoDB, PostgreSQL, TensorFlow, PyTorch, Scikit-Learn, Docker, Git, Linux" />
+<img src="assets/t_focus.svg" width="100%" alt="Current Focus" />
+<img src="assets/focus.svg" width="100%" alt="AI & ML · Robotics · Problem Solving & Algorithms" />
 
 <br>
 
